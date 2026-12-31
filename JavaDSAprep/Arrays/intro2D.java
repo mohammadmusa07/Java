@@ -19,5 +19,6 @@ public class intro2D {
             }
             System.out.println();
 } 
+sc.close();
 }
 }

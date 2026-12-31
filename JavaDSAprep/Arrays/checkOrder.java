@@ -23,5 +23,6 @@ public class checkOrder {
         else { 
             System.out.println(" THE NUMBERS ARE NOT IN ASSENDING ORDER ");
         }
+        sc.close();
     }
 }
