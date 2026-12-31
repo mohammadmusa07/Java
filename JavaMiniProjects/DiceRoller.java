@@ -14,7 +14,7 @@ public class DiceRoller {
             for (int i = 1; i <= noOfDice; i++) {
                 int diceValue = random.nextInt(1, 7);
                 printDice(diceValue);
-                System.out.println("YOU ROLLED " + roll);
+                System.out.println("YOU ROLLED " + diceValue);
                 totalRolls += totalRolls;
             }
         } else {
