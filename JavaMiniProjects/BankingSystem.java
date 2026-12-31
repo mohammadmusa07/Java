@@ -18,9 +18,13 @@ public class BankingSystem {
                 System.out.println("3. DEPOSIT MONEY ");
                 System.out.println("4. EXIT");
                 input = sc.nextInt();
-                switch (input) {
+
+
+                    switch (input) {
                     case 1: System.out.println(" BALANCE = " + currency + balance );
                         break;
+
+
                     case 2 : System.out.println(" ENTER AMOUNT ");
                     double amount = sc.nextDouble();
                     if ((balance - amount) < 0 ) {
@@ -32,6 +36,8 @@ public class BankingSystem {
                     System.out.println("BALANCE LEFT = " + balance);
                     } 
                     break;
+
+
                     case 3 : System.out.println("ENTER AMOUNT");
                     double amountt = sc.nextDouble();
                     if (amountt <= 0) {
@@ -41,12 +47,15 @@ public class BankingSystem {
                     System.out.println("UPDATED BALANCE  = " + balance);
                     }
                     break;
-                    case 4 : break;
+
+
+                    case 4 : System.out.println("THANK YOU. HAVE A NICE DAY !");
+                         break;
                     default: System.out.println("INVALID INPUT ");
                         break;
                 }
             }
-                } else {
+                    } else {
                     System.out.println("INVALID PIN ");
                 
                 }
