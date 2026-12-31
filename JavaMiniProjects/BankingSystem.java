@@ -34,7 +34,7 @@ public class BankingSystem {
                     break;
                     case 3 : System.out.println("ENTER AMOUNT");
                     double amountt = sc.nextDouble();
-                    if (amount <= 0) {
+                    if (amountt <= 0) {
                         System.out.println("ENTER VALID INPUT");
                     } else {
                     balance = balance + amountt;
