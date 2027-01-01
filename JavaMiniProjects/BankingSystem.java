@@ -4,7 +4,7 @@ public class BankingSystem {
         Scanner sc = new Scanner(System.in);
                 double balance = 100.0;
                 char currency = '$';
-                int savedPin = 2027;
+                int savedPin = 7471;
                 System.out.println("WELCOME TO THE BANK ");
                 System.out.println("ENTER PIN");
                 int pin = sc.nextInt();
