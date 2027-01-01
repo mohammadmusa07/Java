@@ -19,7 +19,9 @@ public class SearchArray {
         if (!isFound){
             System.out.println("THIS FRUIT IS NOT PRESENT IN THE ARRAY ");
         }
+        sc.close();
         }
+
 
     }
 
