@@ -16,5 +16,6 @@ public class numberSearch {
             System.out.println(i);
             }
         }
+        sc.close();
     }
 }
